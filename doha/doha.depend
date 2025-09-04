@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1757002718 source:c:\users\pc\documents\doha\doha\main.c
+	<stdio.h>
+	<stdlib.h>
+
